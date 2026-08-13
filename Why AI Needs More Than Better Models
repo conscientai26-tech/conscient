@@ -1,0 +1,197 @@
+## The layer around the model
+
+A lot of AI progress is discussed as if the model is the whole product.
+
+Better reasoning, lower token costs, larger context windows and better tool use obviously matter. But a useful AI system has more moving parts than the model itself.
+
+A strong model can still be surprisingly useless if it is working with the wrong information, old information, fragmented history or no understanding of what the user already knows.
+
+This is part of what I am interested in with Conscient.
+
+There is a lot of effort going into making models smarter and cheaper. I think there is still a large amount of performance left in everything around the model.
+
+How is information collected?
+
+How is it organized?
+
+What survives between sessions?
+
+What gets updated when reality changes?
+
+Which source did a claim originally come from?
+
+Does the system know that something it said three days ago is no longer true?
+
+Does another agent have access to the same state or does it start again from scratch?
+
+These problems become more important, not less important, as AI gets better.
+
+If models keep improving extremely quickly, better information infrastructure makes those models more useful.
+
+If model improvement eventually becomes harder and each additional capability gain becomes more expensive, then improving the system around the model becomes one of the other places where useful performance can still be gained.
+
+Either way, there is a reason to work on it.
+
+### Information is cheap. Keeping track of it is not.
+
+AI can already generate more information than a person could possibly consume.
+
+It can summarize an article, explain it from five angles, generate twenty follow-up questions and search for related material in seconds.
+
+The problem is that after doing this for a few days, the user can easily end up with even more information to manage than before.
+
+The important question becomes less about whether another answer can be generated and more about what should survive from all of those answers.
+
+For a topic that changes over time, I want Conscient to maintain something closer to a current model of the topic.
+
+Not just a collection of summaries.
+
+It should know that one claim came from a certain source, another source later contradicted it, an assumption is now outdated, one question is still unresolved and a new development changes something the user previously cared about.
+
+That is why I keep coming back to state.
+
+The useful thing is not necessarily the last answer the AI generated. It is everything that should still be true after the answer disappears from the screen.
+
+### Humans are also part of the problem
+
+People are bad at doing this manually.
+
+I can research something deeply today and still forget a source next week. I can remember the conclusion while forgetting the assumption that produced it. I can open ten tabs, ask an AI several questions, save two notes and then later reconstruct half of the same context because it is spread across different places.
+
+Teams compensate for this with researchers, analysts, meetings, documentation and people whose job is partly to keep everyone synchronized.
+
+Individuals usually cannot.
+
+This is one reason I think AI can eventually give individuals and very small teams capabilities that previously required a research team.
+
+Not because a chatbot magically replaces five researchers.
+
+The more interesting version is that AI can continuously do parts of the work around research: monitoring, comparing sources, keeping timelines, noticing changes, preserving previous questions and preparing the next useful thing to investigate.
+
+One person with good AI infrastructure should eventually be able to keep track of far more than one person can today.
+
+That is much more interesting to me than simply making another chat interface.
+
+### From isolated AI to shared state
+
+AI today is also still strangely fragmented.
+
+You can have useful information in a chatbot, another piece in a document, something else in search history, a separate conversation in another app and an agent that knows none of it.
+
+The intelligence exists, but the state is broken apart.
+
+I do not think this remains the final architecture.
+
+As AI becomes more agentic and appears across more applications and devices, different systems will need some way of working from the same underlying reality.
+
+That is the deeper meaning of the idea already mentioned above:
+
+**state first, interface second.**
+
+Chat can be one interface.
+
+A feed can be another.
+
+A timeline, graph or briefing can be another.
+
+An agent can use the same state without requiring the user to explain the entire topic again.
+
+The interface should be replaceable without destroying the accumulated understanding behind it.
+
+This is also why I do not see Conscient's long-term value as being tied to one particular UI.
+
+The current Android overlay, feed and chat are ways of interacting with the system. They are not the whole system.
+
+### The value of a delta
+
+There is another simple consequence of persistent state.
+
+Once a system knows what you already knew, it does not have to explain everything again.
+
+A normal summary answers:
+
+> What happened?
+
+A persistent system can answer:
+
+> What changed since the last time I looked at this?
+
+That can be much more useful.
+
+Maybe 95% of a story is unchanged and only one new fact matters.
+
+Maybe a source confirmed something that was uncertain yesterday.
+
+Maybe a forecast should now be updated.
+
+Maybe nothing important changed at all.
+
+The system should be able to distinguish those cases instead of producing another complete briefing every time.
+
+As the amount of AI-generated information grows, I think this becomes increasingly important. More output makes filtering and change detection more valuable.
+
+### Competition
+
+Search, chat, feeds and note-taking tools already solve parts of this problem.
+
+Search is good at finding things.
+
+Chat is good at reasoning about what is in front of it.
+
+Notes are good at storing things.
+
+Feeds are good at delivering new things.
+
+None of those properties by themselves are what I am trying to build.
+
+The missing piece I care about is the continuity between them.
+
+What did we find?
+
+What did we conclude?
+
+Where did it come from?
+
+What changed?
+
+What is now wrong?
+
+What is still open?
+
+What matters to this particular user?
+
+If existing products solve that well, then there is less reason for Conscient to exist. That is a real competitive risk.
+
+I do not assume that a prompt or access to a particular model is a moat. It obviously is not.
+
+The more defensible part, if Conscient works, would have to come from the state accumulated through use: events, claims, sources, corrections, questions, changes, relevance signals and the history of how a user or team has worked through a topic.
+
+A competitor can use the same model.
+
+It cannot instantly recreate months of useful state.
+
+### Where I think this goes
+
+The first goal is much smaller than all of this.
+
+I want to know whether people actually return to an Event Workspace when the underlying topic changes.
+
+If they do not, the larger thesis does not matter.
+
+But if persistent state proves useful for individuals, the same basic idea can extend further.
+
+A researcher needs state.
+
+A team needs shared state.
+
+An AI agent also needs state if it is expected to do useful work over time instead of repeatedly starting from a blank context window.
+
+That creates a possible path from a personal information workspace toward an information layer that both people and agents can use.
+
+The larger bet behind Conscient is therefore not that AI needs more information.
+
+It is almost the opposite.
+
+AI is making information and intelligence abundant.
+
+The harder problem is making sure that all of that intelligence is working from the right version of reality.
