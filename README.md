@@ -220,6 +220,12 @@ The broader thesis is that the collect-to-organize cycle becomes a competitive v
 
 Individuals and teams that can turn fragmented signals into updated understanding faster will have an advantage.
 
+## Research notes
+
+The product thesis also extends into broader questions about AI, organization, companies, and institutions.
+
+- [The Organization Gap in the Age of AI](research/the-organization-gap-in-the-age-of-ai.md) — how information abundance creates a new bottleneck around organized state, and how the same pattern scales from individuals to agent systems, companies, and states.
+
 ## Status
 
 Conscient is an early product built by me as a solo founder.
