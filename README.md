@@ -40,6 +40,7 @@ The notes in [`AI-Semantics`](AI-Semantics/) develop that argument in sequence:
 4. [`The Optimal AI Feed`](AI-Semantics/04-optimal-ai-feed.md) — an information feed optimized for useful model updates rather than attention.
 5. [`Reality Grounding`](AI-Semantics/05-reality-grounding.md) — why faster AI reasoning makes empirical feedback, friction data, and contact with reality more important rather than less.
 6. [`State First, Interface Second`](AI-Semantics/06-state-first-interface-second.md) — the larger architecture: information stored in a deeper structured state from which feeds, chats, audio, presentations, agents, and other interfaces can be generated.
+7. [`From Fragmented Tools to a Living Information System`](AI-Semantics/07-from-fragmented-tools-to-a-living-information-system.md) — the unified architecture: why fragmentation follows from the full information loop, how Conscient approximates a persistent research team, and how the same state can extend into work, agents, and infrastructure.
 
 These are not meant as isolated essays. They are parts of the same developing thesis.
 
